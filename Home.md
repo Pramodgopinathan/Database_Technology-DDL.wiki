@@ -14,7 +14,8 @@ Following are the SQL Command
 
 DDL could be used to define the database schema.
 
-## Lets start from each constraint
+## Lets start from each constraint:
+
 * UNIQUE -  The UNIQUE constraint ensures that all values in a column are different.
 * NOT NULL - The NOT NULL constraint enforces a column to NOT accept NULL values.
 * PRIMARY KEY - The PRIMARY KEY constraint uniquely identifies each record in a table.
