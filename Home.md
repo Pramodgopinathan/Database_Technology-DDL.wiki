@@ -30,7 +30,8 @@ CREATE TABLE STUDENTS (
 	student_total_credit INT, 
 	student_enronment_date DATE DEFAULT GETDATE(),
 	student_city varchar(255),
-	student_age INT CHECK (student_age>= 21 AND student_city= 'Bangalore'),
+	student_age INT,
+	CHECK (student_age>= 21 AND student_city= 'Bangalore'),
 	PRIMARY KEY (student_id)
 );
 ```
