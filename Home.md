@@ -21,8 +21,14 @@ DDL could be used to define the database schema.
 * PRIMARY KEY - The PRIMARY KEY constraint uniquely identifies each record in a table.
 * CHECK - The CHECK constraint is used to limit the value range that can be placed in a column.
 * DEFAULT - The DEFAULT constraint is used to set a default value for a column.
+* FOREIGN KEY - The FOREIGN KEY constraint is used to prevent actions that would destroy links between tables.
 
 ```sql
+CREATE TABLE DEPARTMENTS (
+	dept_name INT NOT NULL PRIMARY KEY,
+	dept_building INT NOT NULL,
+	dept_budget INT,	
+);
 CREATE TABLE STUDENTS (
 	dept_name INT NOT NULL, 
 	student_id INT NOT NULL UNIQUE, 
@@ -32,7 +38,8 @@ CREATE TABLE STUDENTS (
 	student_city varchar(255),
 	student_age INT,
 	CHECK (student_age>= 21 AND student_city= 'Bangalore'),
-	PRIMARY KEY (student_id)
+	PRIMARY KEY (student_id),
+	FOREIGN KEY(dept_name) REFERENCES dbo.DEPARTMENTS(dept_name)
 );
 ```
 `Commands completed successfully.`
