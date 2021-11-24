@@ -72,3 +72,10 @@ sp_rename 'STUDENTS.[student_enronment_date]', 'student_enrollment_date','COLUMN
 
 ```
 Note: We cant use ALTER for renaming rather we have to use Transact-SQL
+
+### SQL command to ADD or DROP Constraints
+
+```sql
+ALTER TABLE STUDENTS
+ADD CONSTRAINT PK_dept_name PRIMARY KEY (dept_name); 
+```
