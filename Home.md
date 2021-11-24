@@ -52,3 +52,4 @@ SELECT *
 FROM INFORMATION_SCHEMA.COLUMNS
 WHERE table_name = 'STUDENTS'
 ```
+![](https://github.com/Pramodgopinathan/Database_Technology-DDL/blob/43a1482d91cd39da19eebb5d562efadece1c0747/INFORMATION_SCHEMA.COLUMNS.PNG)
