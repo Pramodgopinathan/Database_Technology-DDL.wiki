@@ -25,11 +25,11 @@ DDL could be used to define the database schema.
 ```sql
 CREATE TABLE STUDENTS (
 	dept_name INT NOT NULL, 
-	student_id INT NOT NULL, 
-	student_name varchar(50),
+	student_id INT NOT NULL UNIQUE, 
+	student_name varchar(255),
 	student_total_credit INT, 
 	student_enronment_date DATE DEFAULT GETDATE(),
-	student_city varchar(50),
+	student_city varchar(255),
 	student_age INT CHECK (student_age>= 21 AND student_city= 'Bangalore'),
 	PRIMARY KEY (student_id)
 );
