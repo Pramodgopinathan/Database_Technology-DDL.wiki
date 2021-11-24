@@ -78,4 +78,8 @@ Note: We cant use ALTER for renaming rather we have to use Transact-SQL
 ```sql
 ALTER TABLE STUDENTS
 ADD CONSTRAINT PK_dept_name PRIMARY KEY (dept_name); 
+
+ALTER TABLE STUDENTS
+DROP CONSTRAINT PK_dept_nam;
 ```
+## How do we TRUNCATE TABLE using SQL command?
