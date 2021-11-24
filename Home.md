@@ -14,17 +14,6 @@ Following are the SQL Command
 
 DDL could be used to define the database schema.
 
-CREATE TABLE STUDENTS (
-	dept_name INT NOT NULL, /*Give null values*/
-	student_id INT NOT NULL, 
-	student_name varchar(50),
-	student_total_credit INT, 
-	student_enronment_date DATE DEFAULT GETDATE(),
-	student_city varchar(50),
-	student_age INT CHECK (student_age>= 21 AND student_city= 'Bangalore'),
-	PRIMARY KEY (student_id)
-);
-
 ```
 CREATE TABLE STUDENTS (
 	dept_name INT NOT NULL, /*Give null values*/
