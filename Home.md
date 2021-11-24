@@ -35,3 +35,4 @@ CREATE TABLE STUDENTS (
 	PRIMARY KEY (student_id)
 );
 ```
+`Commands completed successfully.`
