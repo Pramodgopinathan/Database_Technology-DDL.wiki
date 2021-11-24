@@ -14,9 +14,12 @@ Following are the SQL Command
 
 DDL could be used to define the database schema.
 
+Lets start from each constraint
+* UNIQUE -  The UNIQUE constraint ensures that all values in a column are different.
+
 ```
 CREATE TABLE STUDENTS (
-	dept_name INT NOT NULL, /*Give null values*/
+	dept_name INT NOT NULL, 
 	student_id INT NOT NULL, 
 	student_name varchar(50),
 	student_total_credit INT, 
