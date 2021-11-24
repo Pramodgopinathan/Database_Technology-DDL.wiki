@@ -21,7 +21,7 @@ DDL could be used to define the database schema.
 * CHECK - The CHECK constraint is used to limit the value range that can be placed in a column.
 * DEFAULT - The DEFAULT constraint is used to set a default value for a column.
 
-```
+```sql
 CREATE TABLE STUDENTS (
 	dept_name INT NOT NULL, 
 	student_id INT NOT NULL, 
