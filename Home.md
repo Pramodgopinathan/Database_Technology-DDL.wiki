@@ -58,10 +58,16 @@ ADD DateOfBirth date;
 ```
 ![](https://github.com/Pramodgopinathan/Database_Technology-DDL/blob/a3a8c4527fd5c0a60af730da0476e8df04a1a9f9/ADD%20COLUMN.PNG)
 
-### same way we could use drop, rename, add constraints and drop constraints
+ same way we could use drop, rename, add constraints and drop constraints
 ### SQL command to drop DateofBirth column 
 
 ```sql
 ALTER TABLE STUDENTS
 DROP COLUMN DateOfBirth;
 ```
+### SQL command to rename enronment to enrollment column 
+
+```sql
+sp_rename 'STUDENTS.[student_enronment_date]', 'student_enrollment_date','COLUMN';
+```sql
+Note: We cant use ALTER for renaming rather we have to use Transact-SQL
