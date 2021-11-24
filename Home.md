@@ -69,5 +69,6 @@ DROP COLUMN DateOfBirth;
 
 ```sql
 sp_rename 'STUDENTS.[student_enronment_date]', 'student_enrollment_date','COLUMN';
-```sql
+
+```
 Note: We cant use ALTER for renaming rather we have to use Transact-SQL
